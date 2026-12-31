@@ -68,7 +68,7 @@ hugo server       # then open http://localhost:1313/
 
 ## 6. Contact form
 
-The form posts to [Formspree](https://formspree.io) (free tier: 50 messages/month). Messages are emailed to the address on the Formspree account.
+The form posts to [Formspree](https://formspree.io) in the background (script: `layouts/_partials/hooks/body-end/formspree-ajax.html`, so visitors stay on the site and see an inline thank-you) (free tier: 50 messages/month). Messages are emailed to the address on the Formspree account.
 
 1. Sign in to Formspree and create a form. You get a URL like `https://formspree.io/f/abcdwxyz`.
 2. In `content/_index.md`, under the `contact-info` block, set:
