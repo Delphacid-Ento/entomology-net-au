@@ -1,5 +1,7 @@
 # entomology.net.au
 
+See [HOW-TO-UPDATE.md](HOW-TO-UPDATE.md) for the edit, commit and push routine.
+
 Website for the Entomology Lab at Southern Cross University. Built with [Hugo](https://gohugo.io/) and the [Hugo Blox](https://hugoblox.com/) academic kit. Pushing to `main` builds and publishes it to GitHub Pages.
 
 ## Where things live
