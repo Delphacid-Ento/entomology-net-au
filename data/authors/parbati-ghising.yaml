@@ -1,0 +1,15 @@
+schema: hugoblox/author/v1
+slug: parbati-ghising
+name:
+  display: Parbati Ghising
+role: MSc student
+user_groups:
+  - MSc Students
+weight: 60
+bio: |
+  MSc project on pasture mealybug.
+affiliations:
+  - name: Southern Cross University
+    url: https://www.scu.edu.au/
+interests:
+  - Pasture mealybug

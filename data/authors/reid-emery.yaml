@@ -1,0 +1,16 @@
+schema: hugoblox/author/v1
+slug: reid-emery
+name:
+  display: Reid Emery
+role: PhD student
+user_groups:
+  - PhD Students
+weight: 30
+bio: |
+  Reid is an industry entomologist and Southern Cross University PhD student who works closely with macadamia farmers in the Southeast Queensland region to better manage crop pests through more sustainable means. His PhD focuses on the biology of soapberry bugs in macadamia orchards, assessing the efficacy of currently registered pesticides and determining possible integrated pest management techniques. Outcomes will provide increased crop pest awareness and control strategies for consultants, improving yield protection for growers and quality of product for processing plants and consumers.
+affiliations:
+  - name: Southern Cross University
+    url: https://www.scu.edu.au/
+interests:
+  - Macadamia IPM
+  - Soapberry bugs

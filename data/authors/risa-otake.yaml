@@ -1,0 +1,15 @@
+schema: hugoblox/author/v1
+slug: risa-otake
+name:
+  display: Risa Otake
+role: MSc student
+user_groups:
+  - MSc Students
+weight: 70
+bio: |
+  Risa's project investigates how various feed sources influence Black Soldier Fly (BSF) production, with a specific focus on chitin content. The outcomes will demonstrate the potential for advancements on BSF farms, leading to increased efficiency of BSF products and better organic waste management.
+affiliations:
+  - name: Southern Cross University
+    url: https://www.scu.edu.au/
+interests:
+  - Black soldier fly

@@ -1,0 +1,15 @@
+schema: hugoblox/author/v1
+slug: kylie-rolls
+name:
+  display: Kylie Rolls
+role: Student (fire ants)
+user_groups:
+  - Other Students
+weight: 50
+bio: |
+  Fire ants.
+affiliations:
+  - name: Southern Cross University
+    url: https://www.scu.edu.au/
+interests:
+  - Fire ants

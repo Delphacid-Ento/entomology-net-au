@@ -1,0 +1,11 @@
+schema: hugoblox/author/v1
+slug: jakia-sultana
+name:
+  display: Jakia Sultana
+role: PhD student, University of New England
+user_groups:
+  - PhD Students (UNE, Armidale)
+weight: 80
+affiliations:
+  - name: Southern Cross University
+    url: https://www.scu.edu.au/

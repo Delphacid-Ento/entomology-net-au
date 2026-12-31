@@ -1,0 +1,16 @@
+schema: hugoblox/author/v1
+slug: ed-white
+name:
+  display: Ed White
+role: PhD student
+user_groups:
+  - PhD Students
+weight: 10
+bio: |
+  Ed is investigating the ecological dynamics of dung beetles under various livestock management regimes across the Northern Rivers. His research combines emerging techniques like microbiome analysis with simple, replicable trapping methods that anyone can use. Ed's project aims to develop low-impact, high-quality and collaborative approaches to assess how farming practices impact insect diversity and soil health. By making biodiversity monitoring accessible to farmers and land managers, Ed's work highlights the essential role insects play as ecosystem engineers in agricultural systems and bridges the gap between ecological science and land management. Ed's work is funded by SCU and the SQNNSW Drought Resilience Adoption and Innovation Hub.
+affiliations:
+  - name: Southern Cross University
+    url: https://www.scu.edu.au/
+interests:
+  - Dung beetles
+  - Soil health

@@ -1,0 +1,24 @@
+schema: hugoblox/author/v1
+slug: nigel-andrew
+name:
+  display: Prof. Nigel Andrew
+role: Chair of Science, Southern Cross University
+user_groups:
+  - Principal Investigator
+weight: 1
+bio: |
+  Nigel is an entomologist and Chair of Science at Southern Cross University. He was awarded the 2024 Ian Mackerras Medal from the Australian Entomological Society, and is a 2020 Fulbright Senior Scholar. Nigel is a panel member of the Australian Research Council College of Experts, Editor-in-Chief of Austral Ecology and President of the Entomological Society of NSW. He is also a member of the NSW Fulbright Postgraduate, Postdoctoral and Future Scholar Scholarship Panels, and a Fellow of the Royal Entomological Society.
+affiliations:
+  - name: Southern Cross University
+    url: https://www.scu.edu.au/
+links:
+  - icon: academicons/orcid
+    url: https://orcid.org/0000-0002-2850-2307
+  - icon: academicons/google-scholar
+    url: https://scholar.google.com.au/citations?user=oLlsq5YAAAAJ&hl=en
+  - icon: academicons/researchgate
+    url: https://www.researchgate.net/profile/Nigel-Andrew
+interests:
+  - Insect ecology
+  - Thermal physiology
+  - Dung beetles

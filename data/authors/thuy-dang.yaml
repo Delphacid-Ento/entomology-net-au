@@ -1,0 +1,15 @@
+schema: hugoblox/author/v1
+slug: thuy-dang
+name:
+  display: Thuy Dang
+role: PhD student
+user_groups:
+  - PhD Students
+weight: 20
+bio: |
+  Thuy is working on sustainable macadamia development in Lam Dong Province, Vietnam.
+affiliations:
+  - name: Southern Cross University
+    url: https://www.scu.edu.au/
+interests:
+  - Macadamia
