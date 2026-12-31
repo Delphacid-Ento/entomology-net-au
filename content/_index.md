@@ -39,6 +39,28 @@ sections:
       show_date: false
       show_read_time: false
       show_read_more: true
+  - block: collection
+    id: news
+    content:
+      title: Latest News
+      subtitle: ''
+      text: ''
+      page_type: blog
+      count: 3
+      filters:
+        author: ''
+        category: ''
+        tag: ''
+        exclude_featured: false
+        exclude_future: false
+        exclude_past: false
+        publication_type: ''
+      offset: 0
+      order: desc
+    design:
+      view: card
+      spacing:
+        padding: [0, 0, 0, 0]
   - block: markdown
     id: publications
     content:

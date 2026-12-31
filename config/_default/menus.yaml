@@ -8,6 +8,9 @@ main:
   - name: Lab Members
     url: /people/
     weight: 30
+  - name: News
+    url: /blog/
+    weight: 35
   - name: Publications
     url: /#publications
     weight: 40

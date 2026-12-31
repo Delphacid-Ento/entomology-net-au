@@ -14,6 +14,7 @@ Edit files with any text editor (VS Code, Kate, etc.). Markdown files are plain 
 | I want to… | Edit this |
 |---|---|
 | Change homepage text, sections or order | `content/_index.md` |
+| Add a news post | Create `content/blog/<short-name>/index.md` (see "Add a news post" below) |
 | Edit a research project | `content/projects/<name>/index.md` |
 | Add a research project | Copy a project folder, rename it, edit `index.md`. Add `featured.jpg` beside it for the card image. `weight:` sets the order. |
 | Edit or add a lab member | `data/authors/<name>.yaml`. Photo goes in `assets/media/authors/<name>.jpg` (square, ~700px). The `user_groups:` field controls which heading they appear under. |
@@ -42,6 +43,24 @@ interests:
 ```
 
 Then add `assets/media/authors/jane-smith.jpg`. The group name must match one listed in `content/people/_index.md`.
+
+### Add a news post (example)
+
+Create `content/blog/<short-name>/index.md`:
+
+```markdown
+---
+title: "Title of the post"
+date: 2026-12-31
+summary: "One sentence shown on the news card."
+tags:
+  - Dung Beetles
+---
+
+Write the post in Markdown. Links look like [text](https://example.com).
+```
+
+Put images in the same folder. A file called `featured.jpg` becomes the card and top-of-post image. Show another image in the text with `![description](other-photo.jpg)`. The three newest posts also appear on the homepage. The 18 posts from the old GoDaddy blog are already here, and their old `/f/<name>` addresses redirect to `/blog/<name>/`.
 
 ## 3. Commit and push (GitKraken)
 
