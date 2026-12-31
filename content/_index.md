@@ -66,4 +66,6 @@ sections:
           url: https://scholar.google.com.au/citations?user=oLlsq5YAAAAJ&hl=en
         - icon: academicons/researchgate
           url: https://www.researchgate.net/profile/Nigel-Andrew
+      show_form: true
+      form_action: https://formspree.io/f/xaejkogy
 ---
